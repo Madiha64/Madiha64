@@ -129,6 +129,19 @@ A local AI assistant combining conversational LLMs, document retrieval, and voic
 **Tech Stack:** Python, Streamlit, LangChain, Ollama, FAISS, FFmpeg.
 
 ---
+### [Bengaluru House Price Prediction with MySQL](https://github.com/Madiha64/Bengaluru-House_Price-Prediction_with_Database)
+
+A full-stack machine learning application that predicts residential property prices in Bengaluru based on location, property size, number of bedrooms, and bathrooms.
+
+- Developed a Linear Regression model using Scikit-learn to estimate house prices.
+- Built a Flask REST API to connect the trained machine learning model with the web interface.
+- Designed an interactive frontend using HTML, CSS, and JavaScript.
+- Integrated MySQL to store property details and prediction results.
+- Implemented environment-based database configuration to protect credentials.
+
+**Tech Stack:** Python, Scikit-learn, Pandas, NumPy, Flask, HTML, CSS, JavaScript, MySQL.
+
+---
 
 ##  GitHub Activity
 
